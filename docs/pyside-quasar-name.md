@@ -1,4 +1,4 @@
-非常明智的选择！**方案 A（PySide-Quasar）是最稳健、最具可持续性、且成本最低的路线。** 它既保留了你当前的代码积累，又顺利解决了未来版本绑死的隐患。
+非常明智的选择！**方案 A（pyside-quasar）是最稳健、最具可持续性、且成本最低的路线。** 它既保留了你当前的代码积累，又顺利解决了未来版本绑死的隐患。
 
 为了让这个名字不仅有“面子”（高大上），更有“里子”（符合企业级生态），我从**工程落地、PyPI 规范、版本策略、品牌包装**四个维度为你梳理一套完整的定版方案：
 
@@ -12,7 +12,7 @@
    - 规则：全小写，用连字符 `-`。用户在终端敲 `pip install pyside-quasar`。
 2. **Python 导入名（代码名）**：`pyside_quasar`
    - 规则：全小写，用下划线 `_`。用户在代码写 `from pyside_quasar.components import Button`。
-3. **品牌展示名（门面）**：`PySide-Quasar`
+3. **品牌展示名（门面）**：`pyside-quasar`
    - 规则：首字母大写，连字符连接。用在 GitHub 仓库名、README 标题、PyPI 官方网页的大标题上。
 
 ---
@@ -67,7 +67,7 @@ __qt_version__ = "PySide6"
 既然做企业级、旗舰版，并且有“铝电解工控”的行业背景，你的 Slogan 和简介必须亮眼。
 
 **GitHub/PyPI 顶部大标题：**
-> # PySide-Quasar ⚛️
+> # pyside-quasar ⚛️
 > **A Quasar-inspired, enterprise-grade component framework for PySide.**
 
 **一句话简介（Slogan）：**

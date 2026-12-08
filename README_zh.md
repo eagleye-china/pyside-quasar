@@ -1,4 +1,4 @@
-# PySide-Quasar 1.0.0
+# pyside-quasar 1.0.0
 
 <p align="center">
   <img src="resources/icons/pyside-quasar-sealed.svg"
@@ -12,7 +12,7 @@
 [![PyPI version](https://img.shields.io/pypi/v/pyside-quasar?color=blue&label=PyPI)](https://pypi.org/project/pyside-quasar/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-**PySide-Quasar** 是面向企业桌面应用的 PySide6 UI 组件框架，受 Vue *Quasar Framework*
+**pyside-quasar** 是面向企业桌面应用的 PySide6 UI 组件框架，受 Vue *Quasar Framework*
 的设计语言启发。所有自绘组件通过 `QPainter` 原生绘制，**零 QSS 依赖**，规避跨平台样式
 崩坏与高 DPI 糊边问题。适合工业控制、监控大屏、数据密集型桌面客户端。
 

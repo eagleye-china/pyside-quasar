@@ -51,7 +51,7 @@ def write_code_to_file(file_path: str, code: str):
 def run_agent(user_prompt):
     messages = [
         {"role": "system",
-         "content": "你是 PySide-Quasar 框架的 AI 架构师。请使用工具将代码直接写入本地。代码必须使用 QPainter 纯自绘，严禁 QSS。"},
+         "content": "你是 pyside-quasar 框架的 AI 架构师。请使用工具将代码直接写入本地。代码必须使用 QPainter 纯自绘，严禁 QSS。"},
         {"role": "user", "content": user_prompt}
     ]
 

@@ -16,7 +16,7 @@
 | 测试仓库 | https://test.pypi.org/project/pyside-quasar/ |
 | 正式仓库 | https://pypi.org/project/pyside-quasar/ |
 | 官方分类器列表 | https://pypi.org/classifiers/ |
-| GitHub 仓库 | https://github.com/eagleye-china/PySide-Quasar |
+| GitHub 仓库 | https://github.com/eagleye-china/pyside-quasar |
 
 ---
 

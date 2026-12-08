@@ -156,7 +156,7 @@ gallery --smoke → ruff → import-linter（共 9 步）。
   该提交仅含 `PROMPT.md`（96 insertions / 84 deletions）；父提交 `f3bde0f`
   （494 files changed / 8,932+ / 70,913−），HEAD 文件数 190。
 - **tags**：`v1.0.0` → `1df0447`、`v0.2.2` → `53f9975`（历史 tag，不回改）。
-- **remote** `origin git@github.com:eagleye-china/PySide-Quasar.git`；
+- **remote** `origin git@github.com:eagleye-china/pyside-quasar.git`；
   `origin/main` = `1df0447`，与本地 main 同步（push 已完成）。
 - **PyPI `pyside-quasar 1.0.0`（LATEST RELEASE）**：
 

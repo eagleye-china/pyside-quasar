@@ -1,4 +1,4 @@
-# PySide-Quasar 1.0.0
+# pyside-quasar 1.0.0
 
 <p align="center">
   <img src="resources/icons/pyside-quasar-sealed.svg"
@@ -13,7 +13,7 @@
 [![Python Version](https://img.shields.io/pypi/pyversions/pyside-quasar)](https://pypi.org/project/pyside-quasar/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-**PySide-Quasar** is an enterprise UI component framework for PySide6, inspired by the design
+**pyside-quasar** is an enterprise UI component framework for PySide6, inspired by the design
 language of Vue's *Quasar Framework*. It renders every self-drawn component natively with
 `QPainter` — **zero QSS dependencies** — avoiding cross-platform style breakage and
 high-DPI blurriness. Ideal for industrial control panels, monitoring dashboards, and
