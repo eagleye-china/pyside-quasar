@@ -1,161 +1,194 @@
-pyside-quasar/
-├── src/
-│   └── pyside_quasar/
-│       ├── __init__.py
-│       ├── py.typed
-│       ├── core/
-│       │   ├── __init__.py
-│       │   ├── theme/
-│       │   │   ├── __init__.py
-│       │   │   ├── manager.py
-│       │   │   ├── tokens.py
-│       │   │   ├── palette.py/
-│       │   │   └── contrast.py
-│       │   ├── base/
-│       │   │   ├── __init__.py
-│       │   │   ├── mixin.py
-│       │   │   └── widget.py
-│       │   ├── router/
-│       │   │   ├── __init__.py
-│       │   │   ├── router.py
-│       │   │   ├── guard.py
-│       │   │   └── transition.py
-│       │   ├── state/
-│       │   │   ├── __init__.py
-│       │   │   ├── store.py
-│       │   │   └── slices/
-│       │   │       ├── user_slice.py
-│       │   │       └── app_slice.py
-│       │   ├── events/
-│       │   │   ├── __init__.py
-│       │   │   └── bus.py
-│       │   ├── validation/
-│       │   │   ├── __init__.py
-│       │   │   ├── rule.py
-│       │   │   ├── validator.py
-│       │   │   └── form.py
-│       │   ├── i18n/
-│       │   │   ├── __init__.py
-│       │   │   ├── translator.py
-│       │   │   └── locales/
-│       │   │       ├── zh_CN.json
-│       │   │       └── en_US.json
-│       │   └── utils/
-│       │       ├── __init__.py
-│       │       ├── dpr.py
-│       │       ├── painter.py
-│       │       ├── animation.py
-│       │       ├── color.py
-│       │       └── geometry.py
-│       ├── components/
-│       │   ├── __init__.py
-│       │   ├── primitives/
-│       │   │   ├── __init__.py
-│       │   │   ├── button/
-│       │   │   │   ├── __init__.py
-│       │   │   │   ├── button.py
-│       │   │   │   ├── variant.py
-│       │   │   │   └── ripple.py
-│       │   │   ├── input/
-│       │   │   ├── checkbox.py
-│       │   │   ├── switch.py
-│       │   │   ├── radio.py
-│       │   │   ├── slider.py
-│       │   │   ├── avatar.py
-│       │   │   ├── badge.py
-│       │   │   ├── chip.py
-│       │   │   └── progress/
-│       │   │       ├── line_progress.py
-│       │   │       └── circle_progress.py
-│       │   ├── containers/
-│       │   │   ├── __init__.py
-│       │   │   ├── card/
-│       │   │   ├── tabs/
-│       │   │   ├── dialog/
-│       │   │   ├── drawer/
-│       │   │   ├── collapse/
-│       │   │   └── grid/
-│       │   ├── data/
-│       │   │   ├── __init__.py
-│       │   │   ├── table/
-│       │   │   │   ├── __init__.py
-│       │   │   │   ├── model.py
-│       │   │   │   ├── delegate.py
-│       │   │   │   └── view.py
-│       │   │   ├── list/
-│       │   │   ├── tree/
-│       │   │   └── select/
-│       │   └── feedback/
-│       │       ├── __init__.py
-│       │       ├── toast/
-│       │       │   ├── __init__.py
-│       │       │   ├── toast.py
-│       │       │   ├── position.py
-│       │       │   └── registry.py
-│       │       ├── tooltip.py
-│       │       └── notification.py
-│       ├── layouts/
-│       │   ├── __init__.py
-│       │   ├── main_layout.py
-│       │   ├── auth_layout.py
-│       │   └── blank_layout.py
-│       ├── templates/
-│       │   ├── __init__.py
-│       │   ├── login_page.py
-│       │   ├── dashboard_page.py
-│       │   └── settings_page.py
-│       └── assets/
-│           ├── icons/
-│           │   ├── check.svg
-│           │   └── ...
-│           └── fonts/
-│               └── Roboto-Regular.ttf
-├── tests/
-│   ├── conftest.py
-│   ├── unit/
-│   │   ├── core/
-│   │   ├── components/
-│   │   └── ...
-│   ├── integration/
-│   └── visual/
-│       └── snapshots/
-├── examples/
-│   ├── 01_hello_quasar.py
-│   ├── 02_button_gallery.py
-│   ├── 03_form_validation.py
-│   ├── 04_dashboard.py
-│   └── gallery/
-│       └── components_gallery.py
-├── docs/
-│   ├── index.md
-│   ├── quickstart.md
-│   ├── architecture.md
-│   ├── theming.md
-│   ├── components/
-│   │   ├── button.md
-│   │   └── ...
-│   └── api/
-├── benchmarks/
-│   ├── bench_paint.py
-│   └── bench_theme_switch.py
-├── scripts/
-│   ├── build.py
-│   ├── release.py
-│   └── gen_icons.py
-├── .github/
-│   └── workflows/
-│       ├── ci.yml
-│       ├── release.yml
-│       └── docs.yml
-├── .pre-commit-config.yaml
-├── .editorconfig
-├── .gitignore
-├── pyproject.toml
-├── mkdocs.yml
-├── README.md
-├── README_EN.md
-├── CHANGELOG.md
-├── CONTRIBUTING.md
-├── CODE_OF_CONDUCT.md
-├── SECURITY.md
-└── LICENSE/
+﻿pyside-quasar/
+├─ assets/
+|   └─ icons/
+├─ benchmarks/
+|   ├─ bench_paint.py
+|   └─ bench_theme_switch.py
+├─ docs/
+|   ├─ api/
+|   ├─ components/
+|   |   └─ button.md
+|   ├─ architecture.md
+|   ├─ CATALOG.md
+|   ├─ GITHUB_SSH_GUIDE.md
+|   ├─ index.md
+|   ├─ NEXT1.md
+|   ├─ NEXT2.md
+|   ├─ pyside-quasar-name.md
+|   ├─ pyside_quasar_icon.md
+|   ├─ quickstart.md
+|   ├─ REPORT_FULL_ECOSYSTEM_2026-11-28.md
+|   └─ theming.md
+├─ gallery/
+|   └─ gallery.py
+├─ parity/
+|   ├─ catalog_rules.json
+|   └─ quasar_catalog.json
+├─ resources/
+|   └─ icons/
+|       └─ manifest.json
+├─ scripts/
+|   ├─ build.py
+|   ├─ check_catalog.py
+|   ├─ check_constitution.py
+|   ├─ code_paste_save.py
+|   ├─ fix_imports_v2.py
+|   ├─ gen_catalog.py
+|   ├─ gen_icons.py
+|   ├─ gen_sealed_icon.py
+|   ├─ gen_tree.py
+|   ├─ generate_icons.py
+|   ├─ refactor_v2_components.py
+|   └─ release.py
+├─ src/
+|   ├─ pyside_quasar/
+|   |   ├─ assets/
+|   |   |   ├─ fonts/
+|   |   |   |   └─ Roboto-Regular.ttf
+|   |   |   ├─ icons/
+|   |   |   └─ __init__.py
+|   |   ├─ components/
+|   |   |   ├─ containers/
+|   |   |   |   ├─ __init__.py
+|   |   |   |   ├─ card.py
+|   |   |   |   ├─ dialog.py
+|   |   |   |   ├─ navigation.py
+|   |   |   |   ├─ sequence.py
+|   |   |   |   └─ tabs.py
+|   |   |   ├─ data/
+|   |   |   |   ├─ list/
+|   |   |   |   ├─ select/
+|   |   |   |   ├─ table/
+|   |   |   |   |   ├─ __init__.py
+|   |   |   |   |   ├─ delegate.py
+|   |   |   |   |   ├─ model.py
+|   |   |   |   |   └─ view.py
+|   |   |   |   ├─ tree/
+|   |   |   |   ├─ __init__.py
+|   |   |   |   └─ collections.py
+|   |   |   ├─ feedback/
+|   |   |   |   ├─ __init__.py
+|   |   |   |   ├─ loaders.py
+|   |   |   |   ├─ notification.py
+|   |   |   |   ├─ position.py
+|   |   |   |   ├─ registry.py
+|   |   |   |   ├─ toast.py
+|   |   |   |   └─ tooltip.py
+|   |   |   ├─ primitives/
+|   |   |   |   ├─ __init__.py
+|   |   |   |   ├─ avatar.py
+|   |   |   |   ├─ badge.py
+|   |   |   |   ├─ button.py
+|   |   |   |   ├─ buttons_ext.py
+|   |   |   |   ├─ chat_message.py
+|   |   |   |   ├─ checkbox.py
+|   |   |   |   ├─ display.py
+|   |   |   |   ├─ input.py
+|   |   |   |   ├─ inputs_ext.py
+|   |   |   |   ├─ progress.py
+|   |   |   |   ├─ radio.py
+|   |   |   |   └─ switch.py
+|   |   |   └─ __init__.py
+|   |   ├─ core/
+|   |   |   ├─ base/
+|   |   |   |   ├─ __init__.py
+|   |   |   |   ├─ painted.py
+|   |   |   |   └─ widget.py
+|   |   |   ├─ events/
+|   |   |   |   ├─ __init__.py
+|   |   |   |   └─ bus.py
+|   |   |   ├─ i18n/
+|   |   |   |   ├─ locales/
+|   |   |   |   |   ├─ en_US.json
+|   |   |   |   |   └─ zh_CN.json
+|   |   |   |   ├─ __init__.py
+|   |   |   |   └─ translator.py
+|   |   |   ├─ router/
+|   |   |   |   ├─ __init__.py
+|   |   |   |   ├─ guard.py
+|   |   |   |   ├─ router.py
+|   |   |   |   └─ transition.py
+|   |   |   ├─ state/
+|   |   |   |   ├─ slices/
+|   |   |   |   |   ├─ __init__.py
+|   |   |   |   |   ├─ app_slice.py
+|   |   |   |   |   └─ user_slice.py
+|   |   |   |   ├─ __init__.py
+|   |   |   |   └─ store.py
+|   |   |   ├─ theme/
+|   |   |   |   ├─ __init__.py
+|   |   |   |   ├─ contrast.py
+|   |   |   |   ├─ manager.py
+|   |   |   |   ├─ palette.py
+|   |   |   |   └─ tokens.py
+|   |   |   ├─ utils/
+|   |   |   |   ├─ __init__.py
+|   |   |   |   ├─ animation.py
+|   |   |   |   ├─ color.py
+|   |   |   |   ├─ dpr.py
+|   |   |   |   ├─ geometry.py
+|   |   |   |   └─ painter.py
+|   |   |   ├─ validation/
+|   |   |   |   ├─ __init__.py
+|   |   |   |   ├─ form.py
+|   |   |   |   ├─ rule.py
+|   |   |   |   └─ validator.py
+|   |   |   └─ __init__.py
+|   |   ├─ layouts/
+|   |   |   ├─ __init__.py
+|   |   |   ├─ auth_layout.py
+|   |   |   ├─ base_layout.py
+|   |   |   ├─ blank_layout.py
+|   |   |   └─ main_layout.py
+|   |   ├─ templates/
+|   |   |   ├─ __init__.py
+|   |   |   ├─ base_page.py
+|   |   |   ├─ dashboard_page.py
+|   |   |   ├─ login_page.py
+|   |   |   └─ settings_page.py
+|   |   ├─ __init__.py
+|   |   ├─ directives.py
+|   |   ├─ py.typed
+|   |   └─ services.py
+|   └─ pyside_quasar.egg-info/
+|       ├─ dependency_links.txt
+|       ├─ PKG-INFO
+|       ├─ requires.txt
+|       ├─ SOURCES.txt
+|       └─ top_level.txt
+├─ tests/
+|   ├─ integration/
+|   ├─ unit/
+|   |   ├─ components/
+|   |   |   └─ test_button.py
+|   |   ├─ core/
+|   |   ├─ test_catalog.py
+|   |   ├─ test_components_smoke.py
+|   |   ├─ test_full_ecosystem.py
+|   |   └─ test_public_api.py
+|   ├─ visual/
+|   |   └─ snapshots/
+|   └─ conftest.py
+├─ utils/
+|   ├─ __init__.py
+|   └─ window_utils.py
+├─ AI_CONSTITUTION.md
+├─ build_prod.bat
+├─ build_test.bat
+├─ CHANGELOG.md
+├─ CODE_OF_CONDUCT.md
+├─ CONTRIBUTING.md
+├─ HANDOFF.md
+├─ LICENSE
+├─ mkdocs.yml
+├─ project_structure.txt
+├─ PROMPT.md
+├─ PYPI_GUIDE.md
+├─ pyproject.toml
+├─ README.md
+├─ README_zh.md
+├─ SEALED_REPORT.md
+├─ SECURITY.md
+├─ test_agent.py
+├─ testpypi.py
+└─ tree.txt
